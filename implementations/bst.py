@@ -83,12 +83,12 @@ class BST:
         
 # 5	in_order()	Return a Python list of values: left, node, right	return []	O(n)
     def in_order(self):
+        return self._in_order(self.root)
+
+    def _in_order(self, node):
         ls = []
 
-        if self.root is None:
-            return ls.append(self.root)
-
-        return self.in_order(self.root.left) + self.in_order(self.root) + self.in_order(self.root.right)
+        return 
 
         
         
